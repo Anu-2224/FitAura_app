@@ -21,6 +21,8 @@ import {
   Smile,
   Settings,
   CircleUser,
+  HeartPulse,
+  Dumbbell,
 } from 'lucide-react';
 import Logo from '@/components/logo';
 import { Button } from '@/components/ui/button';
@@ -37,6 +39,8 @@ import type { ReactNode } from 'react';
 const navItems = [
   { href: '/dashboard', icon: LayoutGrid, label: 'Dashboard' },
   { href: '/dashboard/meal-plan', icon: UtensilsCrossed, label: 'Meal Planner' },
+  { href: '/dashboard/meal-analysis', icon: HeartPulse, label: 'Meal Analysis' },
+  { href: '/dashboard/fitness-tips', icon: Dumbbell, label: 'Fitness Tips' },
   { href: '/dashboard/recipes', icon: BookCopy, label: 'Recipes' },
   { href: '/dashboard/mood-tracker', icon: Smile, label: 'Mood Tracker' },
 ];
