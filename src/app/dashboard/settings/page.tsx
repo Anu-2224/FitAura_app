@@ -32,7 +32,7 @@ export default function SettingsPage() {
         <Card>
           <CardHeader>
             <CardTitle className="flex items-center gap-2"><Zap className="h-5 w-5" /> Integrations</CardTitle>
-            <CardDescription>Connect NutriPlan AI with your favorite fitness apps to sync activity data and get more accurate meal plans.</CardDescription>
+            <CardDescription>Connect FitAura with your favorite fitness apps to sync activity data and get more accurate meal plans.</CardDescription>
           </CardHeader>
           <CardContent className="space-y-4">
             <div className="flex items-center justify-between p-4 rounded-lg border">

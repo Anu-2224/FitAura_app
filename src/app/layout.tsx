@@ -3,8 +3,8 @@ import './globals.css';
 import { Toaster } from '@/components/ui/toaster';
 
 export const metadata: Metadata = {
-  title: 'NutriPlan AI',
-  description: 'Your smart companion for healthy eating.',
+  title: 'FitAura',
+  description: 'Your smart companion for fitness and health.',
 };
 
 export default function RootLayout({

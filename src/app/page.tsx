@@ -28,10 +28,10 @@ export default function Home() {
         <section className="relative w-full pt-24 md:pt-32 lg:pt-40">
           <div className="container px-4 md:px-6 text-center space-y-4">
             <h1 className="text-4xl font-headline font-bold tracking-tighter sm:text-5xl md:text-6xl lg:text-7xl/none">
-              Your Smart Companion for <span className="text-primary">Healthy Eating</span>
+              Your Smart Companion for <span className="text-primary">Fitness &amp; Health</span>
             </h1>
             <p className="mx-auto max-w-[700px] text-foreground/80 md:text-xl">
-              Effortlessly plan meals, track nutrition, and achieve your health goals with AI-powered assistance. NutriPlan AI makes healthy living simple, personal, and delicious.
+              Effortlessly plan meals, track nutrition, and achieve your health goals with AI-powered assistance. FitAura makes healthy living simple, personal, and delicious.
             </p>
             <div className="space-x-4 pt-6">
               <Button asChild size="lg">
@@ -63,7 +63,7 @@ export default function Home() {
                 <div className="inline-block rounded-lg bg-muted px-3 py-1 text-sm">Key Features</div>
                 <h2 className="text-3xl font-headline font-bold tracking-tighter sm:text-5xl">Eat Smarter, Not Harder</h2>
                 <p className="max-w-[900px] text-foreground/80 md:text-xl/relaxed lg:text-base/relaxed xl:text-xl/relaxed">
-                  NutriPlan AI is packed with features designed to take the guesswork out of healthy eating.
+                  FitAura is packed with features designed to take the guesswork out of healthy eating.
                 </p>
               </div>
             </div>
@@ -106,7 +106,7 @@ export default function Home() {
         </section>
       </main>
       <footer className="flex flex-col gap-2 sm:flex-row py-6 w-full shrink-0 items-center px-4 md:px-6 border-t">
-        <p className="text-xs text-foreground/70">&copy; 2024 NutriPlan AI. All rights reserved.</p>
+        <p className="text-xs text-foreground/70">&copy; 2024 FitAura. All rights reserved.</p>
         <nav className="sm:ml-auto flex gap-4 sm:gap-6">
           <Link href="#" className="text-xs hover:underline underline-offset-4" prefetch={false}>
             Terms of Service
