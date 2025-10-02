@@ -150,11 +150,15 @@ export default function FitnessTipsPage() {
                     <Flame className="h-6 w-6 text-destructive" />
                     <div>
                       <p className="text-2xl font-bold">
-                        {tip.timerIsActive || tip.elapsedTime > 0 ? calculateCaloriesBurned(tip) : tip.caloriesBurned.split(' ')[0]}
+                         {(tip.timerIsActive || tip.elapsedTime > 0) ? calculateCaloriesBurned(tip) : '0.0'}
                       </p>
                       <p className="text-xs text-muted-foreground">
-                        {tip.timerIsActive || tip.elapsedTime > 0 ? 'Calories Burned (Live)' : 'Calories / 30 min (Est.)'}
+                        Calories Burned (Live)
                       </p>
+                    </div>
+                     <div className="ml-auto text-right">
+                        <p className="text-lg font-semibold">{tip.caloriesBurned.split(' ')[0]}</p>
+                        <p className="text-xs text-muted-foreground">/ 30 min (Est.)</p>
                     </div>
                   </div>
               </CardContent>
