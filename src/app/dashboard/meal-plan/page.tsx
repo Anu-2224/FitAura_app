@@ -1,3 +1,4 @@
+
 'use client';
 
 import { useState } from 'react';
@@ -69,6 +70,10 @@ export default function MealPlanPage() {
     }
     setIsLoading(false);
   }
+
+  const breakfastText = mealPlan?.mealPlan?.split('Lunch:')[0].replace('Breakfast:', '').trim() || '';
+  const lunchText = mealPlan?.mealPlan?.includes('Lunch:') ? `Lunch: ${mealPlan.mealPlan.split('Lunch:')[1]?.split('Dinner:')[0] || ''}`.trim() : '';
+  const dinnerText = mealPlan?.mealPlan?.includes('Dinner:') ? `Dinner: ${mealPlan.mealPlan.split('Dinner:')[1] || ''}`.trim() : '';
 
   return (
     <div className="grid gap-8 md:grid-cols-3">
@@ -235,19 +240,19 @@ export default function MealPlanPage() {
                 <AccordionItem value="item-1">
                   <AccordionTrigger>Breakfast</AccordionTrigger>
                   <AccordionContent>
-                    <pre className="whitespace-pre-wrap font-body text-sm">{mealPlan.mealPlan.split('Lunch:')[0].replace('Breakfast:', '').trim()}</pre>
+                    <pre className="whitespace-pre-wrap font-body text-sm">{breakfastText}</pre>
                   </AccordionContent>
                 </AccordionItem>
                 <AccordionItem value="item-2">
                   <AccordionTrigger>Lunch</AccordionTrigger>
                   <AccordionContent>
-                    <pre className="whitespace-pre-wrap font-body text-sm">{`Lunch: ${mealPlan.mealPlan.split('Lunch:')[1].split('Dinner:')[0]}`.trim()}</pre>
+                    <pre className="whitespace-pre-wrap font-body text-sm">{lunchText}</pre>
                   </AccordionContent>
                 </AccordionItem>
                 <AccordionItem value="item-3">
                   <AccordionTrigger>Dinner</AccordionTrigger>
                   <AccordionContent>
-                    <pre className="whitespace-pre-wrap font-body text-sm">{`Dinner: ${mealPlan.mealPlan.split('Dinner:')[1]}`.trim()}</pre>
+                    <pre className="whitespace-pre-wrap font-body text-sm">{dinnerText}</pre>
                   </AccordionContent>
                 </AccordionItem>
               </Accordion>
